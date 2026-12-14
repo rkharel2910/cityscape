@@ -1,6 +1,9 @@
 cmake_minimum_required(VERSION 3.5)
 project(sample VERSION 0.1.0)
 
+# Allow older vendored dependencies to configure with CMake 4.x.
+set(CMAKE_POLICY_VERSION_MINIMUM 3.5)
+
 set(OpenGL_GL_PREFERENCE "GLVND")
 find_package(OpenGL REQUIRED)
 
